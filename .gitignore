@@ -1,0 +1,5 @@
+node_modules/
+crew-data.json*
+test-*.json*
+.env*
+worker-entry.mjs

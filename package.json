@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "esbuild": "^0.25.12",
+    "lucide-react": "^0.511.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-native-web": "^0.21.2"
+  },
+  "scripts": {
+    "build": "esbuild index.jsx --bundle --alias:react-native=react-native-web --minify --outfile=public/app.js",
+    "start": "node server.js"
+  },
+  "name": "movetroop"
+}
